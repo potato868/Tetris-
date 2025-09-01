@@ -1,0 +1,10 @@
+print(int(10))
+print(int(-10))
+print(int(3.141519))
+print(int("100"))
+print(int("100",2))
+print(int("100",8))
+print(int("100",10))
+print(int("100",16))
+print(int("42895"))
+
